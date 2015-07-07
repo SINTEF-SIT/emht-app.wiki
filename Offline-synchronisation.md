@@ -1,0 +1,13 @@
+The following cases have been considered. The implemented solution is outlined below each case.
+
+- Alarms downstream
+    - Only triggered when the user initially logs in and on GCM notifications. Both these scenarios requires that the user is online.
+
+- Alarm upstream
+    - Handled by the Android SyncAdapter.
+
+- Initial login
+    - Requires connectivity.
+
+- Location upstream
+    - Previous locations when the user was offline is not needed by this system. Therefor location updates are suspended when the user is offline.
