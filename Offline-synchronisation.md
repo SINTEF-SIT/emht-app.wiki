@@ -14,3 +14,6 @@ The following cases have been considered. The implemented solution is outlined b
 
 - GCM registration ID upstream
     - Triggered by the GcmListenerService and handled by the Android SyncAdapter.
+
+- Sensors data downstream
+    - Skip polling of sensor data if device is offline. Only poll sensors when dashboard view is active.
