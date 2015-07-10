@@ -10,5 +10,6 @@ http://wiki.openstreetmap.org/wiki/Tile_usage_policy#Bulk_Downloading
 
 #### Google Maps
 
-Not allowed,see 10.1.3(b) at
+Not allowed, see 10.1.3(b) at
+
 https://developers.google.com/maps/terms
