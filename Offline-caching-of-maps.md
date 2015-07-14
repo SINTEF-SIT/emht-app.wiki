@@ -1,6 +1,6 @@
 ## Cached tile provider
 
-### Tile provider
+### Possible tile providers that allow caching
 
 #### Open Street Maps
 
@@ -14,7 +14,7 @@ Not allowed, see 10.1.3(b) at
 
 https://developers.google.com/maps/terms
 
-## Implemented cached tile provider
+### Implemented cached tile provider
 
 The implemented tile provider pulls tiles from Open Street Maps and stores them in cache on disk and in memory. A maximum zoom level of 17 has been set in the app. To revert back to using Google Maps, remove/comment out the following in MapsActivity:
 
@@ -43,3 +43,11 @@ In onMapReady():
 In onResume() and onMapReady():
 
     googleMap.addTileOverlay(tileOverlayOptions);
+
+#### Max zoom level
+
+The Google Maps API V2 does not allow to set minimum/maximum zoom levels:
+
+https://code.google.com/p/gmaps-api-issues/issues/detail?id=4663
+
+To circumvent this, a "hack" has been implemented that zooms out if the user tries to zoom in beyond maxZoom, instead of showing blank tiles.
