@@ -28,6 +28,15 @@ The implemented tile provider pulls tiles from Open Street Maps and stores them 
             }
         }.createTileOverlayOptions();
 
+
+    googleMap.setOnCameraChangeListener(new GoogleMap.OnCameraChangeListener() {
+            @Override
+            public void onCameraChange(CameraPosition cameraPosition) {
+                if (cameraPosition.zoom > maxZoom)
+                    googleMap.animateCamera(CameraUpdateFactory.zoomTo(maxZoom));
+            }
+        });
+
 In onResume() and onMapReady():
 
     googleMap.addTileOverlay(tileOverlayOptions);
