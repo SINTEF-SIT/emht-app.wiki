@@ -17,3 +17,7 @@ The following cases have been considered. The implemented solution is outlined b
 
 - Sensors data downstream
     - Skip polling of sensor data if device is offline. Only poll sensors when dashboard view is active.
+
+## NetworkChangeReceiver
+
+The NetworkChangeReceiver listens on the android.net.conn.CONNECTIVITY_CHANGE intent and sets the appropriate variable in ServerSync depending on whether we have internet connectivity or not. This variable is checked each time the app wants to update its location to the server or download sensor data. If the device is offline the app will not update or download information.
