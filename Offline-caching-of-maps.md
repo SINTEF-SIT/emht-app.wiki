@@ -18,6 +18,8 @@ https://developers.google.com/maps/terms
 
 The implemented tile provider pulls tiles from Open Street Maps and stores them in cache on disk and in memory. A maximum zoom level of 17 has been set in the app. To revert back to using Google Maps, remove/comment out the following in MapsActivity:
 
+In onCreate():
+
     // add our cached tile provider to map
         mapFragment.getMap().setMapType(GoogleMap.MAP_TYPE_NONE);
         tileOverlayOptions = new CachingUrlTileProvider(this, 256, 256) {
@@ -28,6 +30,7 @@ The implemented tile provider pulls tiles from Open Street Maps and stores them 
             }
         }.createTileOverlayOptions();
 
+In onMapReady():
 
     googleMap.setOnCameraChangeListener(new GoogleMap.OnCameraChangeListener() {
             @Override
