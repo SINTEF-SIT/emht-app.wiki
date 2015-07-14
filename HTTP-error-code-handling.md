@@ -10,3 +10,5 @@ These HTTP error codes in particular should have some error handling in place:
     - Probably means that the alarm we are trying to update has been assigned to someone else.
 - 404: Not found
     - We are trying to update something that does not exist. Should not happen.
+
+Exceptions for the response codes above are implemented in RestAPIClient. They are thrown whenever encountered and are to be caught higher up in the execution chain (i.e. the SyncAdapter).
