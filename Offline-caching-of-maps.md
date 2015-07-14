@@ -16,7 +16,7 @@ https://developers.google.com/maps/terms
 
 ### Implemented cached tile provider
 
-The implemented tile provider pulls tiles from Open Street Maps and stores them in cache on disk and in memory. A maximum zoom level of 17 has been set in the app. To revert back to using Google Maps, remove/comment out the following in MapsActivity:
+The implemented tile provider (https://gist.github.com/mannaz/2c7fd932def8c397cedc) pulls tiles from Open Street Maps and stores them in cache on disk and in memory. A maximum zoom level of 17 has been set in the app. To revert back to using Google Maps, remove/comment out the following in MapsActivity:
 
 In onCreate():
 
