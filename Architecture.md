@@ -1,3 +1,17 @@
+## Initial start of application
+
+The application checks the AccountManager for the number of accounts registered on our authority (account type). If there is no account registered, it will prompt the user to login in.
+
+When the account is successfully added to the AccountManager (i.e. the user enters the server address, username and password and the application is able to retrieve a session token) the MapsActivity is shown.
+
+## Models
+
+The models in the application are replicated from the models in the server. Some additional fields are added to the alarm model for keeping track of whether the alarm is the active assignment and whether the alarm is to be uploaded to the server on the next sync.
+
+## Jackson
+
+The translation and communication of the models to and from the server is achieved using the Jackon library and its Object mapper. A custom filter has been implemented to keep Jackson from retrieving the additional fields that the ORM sets on the models.
+
 ## Events triggering the SyncAdapter
 
 The SyncAdapter is triggered on these occasions:
