@@ -8,6 +8,8 @@ When the account is successfully added to the AccountManager (i.e. the user ente
 
 The models in the application are replicated from the models in the server. Some additional fields are added to the alarm model for keeping track of whether the alarm is the active assignment and whether the alarm is to be uploaded to the server on the next sync.
 
+The models are stored in a SQLite database using the Sugar ORM.
+
 ## Jackson
 
 The translation and communication of the models to and from the server is achieved using the Jackon library and its Object mapper. A custom filter has been implemented to keep Jackson from retrieving the additional fields that the ORM sets on the models.
