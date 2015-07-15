@@ -12,6 +12,38 @@ The models in the application are replicated from the models in the server. Some
 
 The translation and communication of the models to and from the server is achieved using the Jackon library and its Object mapper. A custom filter has been implemented to keep Jackson from retrieving the additional fields that the ORM sets on the models.
 
+## Background services
+
+The application runs a number of background services that either listens on intents broadcasted by the Android OS or to communicate the device location to the server.
+
+### SyncService
+
+Registers our SyncAdapter with the Android OS.
+
+### RegistrationIntentService
+
+Registers the GCM registration ID in the SharedPreferences. Triggers an event to perform a sync.
+
+### EMHTGcmListenerService
+
+Listens for new GCM notifications. Triggers an event to perform a sync in case of a GCM notification containing a "message" with the content "sintef.android.emht.gcm.new_assignment".
+
+### EMHTInstanceIDListenerService
+
+Updates the GCM registration ID in case it is ever refreshed.
+
+### BootReceiver
+
+Starts the ServerSync on device boot.
+
+### AuthenticatorService
+
+Registers our AccountAuthenticator with the Android OS.
+
+### NetworkChangeReceiver
+
+Listens for network events (i.e. WiFi switched on/off etc) and triggers an event to set the appropriate variable in ServerSync depending on whether we have network connectivity or not.
+
 ## Events triggering the SyncAdapter
 
 The SyncAdapter is triggered on these occasions:
