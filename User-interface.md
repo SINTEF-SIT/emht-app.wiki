@@ -7,6 +7,7 @@ The main activity of the app. Shows a map with markers positioned at the locatio
 
 #### Markers
 
+The markers are generated with a custom icon showing a red triangle with a number above. The number shows where the alarm is in the queue of alarms. The user is only allowed to select the first alarm for assessment.
 
 ### AuthenticatorActivity
 
