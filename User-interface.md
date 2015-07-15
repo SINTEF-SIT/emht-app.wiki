@@ -13,3 +13,13 @@ The main activity of the app. Shows a map with markers positioned at the locatio
 ### DashboardActivity
 
 #### Fragments
+
+There are three main fragments in the dashboard, replicating most of the functionality of the server.
+
+- Registration
+- Assessment
+- Actions
+
+In addition there is a DrawerFragment used to hold the slide-in menu.
+
+The fragments are represented in two distinctly different ways, depending on the screen size of the device (i.e. if the device is a tablet or a phone). In the case of a phone, the fragments will be shown one at a time with a pager above that lets the user switch between them. In the case of a tablet all three fragments will be shown given equal width of the screen.
