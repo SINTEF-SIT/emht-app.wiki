@@ -1,0 +1,1 @@
+if possible describe the architecture of the app (how the Account Manager, Content Provider, Sync Adapter and GCM are connected to it)
