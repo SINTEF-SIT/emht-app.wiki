@@ -1,3 +1,7 @@
+## User interaction flow
+
+![User interaction flow](https://raw.githubusercontent.com/SINTEF-SIT/emht-app/master/wiki_resources/emht_flow.png)
+
 ## Activities
 
 ### MapsActivity
