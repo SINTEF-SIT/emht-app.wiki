@@ -1,5 +1,9 @@
 ## User interaction flow
 
+The application checks the AccountManager for the number of accounts registered on our authority (account type). If there is no account registered, it will prompt the user to login in.
+
+When the account is successfully added to the AccountManager (i.e. the user enters the server address, username and password and the application is able to retrieve a session token) the MapsActivity is shown.
+
 ![User interaction flow](https://raw.githubusercontent.com/SINTEF-SIT/emht-app/master/wiki_resources/emht_flow.png)
 
 ## Activities
