@@ -23,6 +23,8 @@ The login view that is displayed when the AccountManager is requested to add an 
 
 ### DashboardActivity
 
+Launched when the user selects an assignment in the map.
+
 #### Fragments
 
 There are three main fragments in the dashboard, replicating most of the functionality of the server.
