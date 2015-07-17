@@ -11,6 +11,8 @@ The markers are generated with a custom icon showing a red triangle with a numbe
 
 ### AuthenticatorActivity
 
+The login view that is displayed when the AccountManager is requested to add an account or when it is unable to sign in the current user (e.g. when the password for the user is changed on the server).
+
 ### DashboardActivity
 
 #### Fragments
