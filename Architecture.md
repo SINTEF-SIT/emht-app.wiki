@@ -16,7 +16,7 @@ The translation and communication of the models to and from the server is achiev
 
 ## Background services
 
-The application runs a number of background services that either listens on intents broadcasted by the Android OS or to communicate the device location to the server.
+The application runs a number of background services that either listens on intents broadcasted by the Android OS or communicates the devices location to the server and retrieves sensor data from the server.
 
 ### SyncService
 
