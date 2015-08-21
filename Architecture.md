@@ -12,31 +12,31 @@ The translation and communication of the models to and from the server is achiev
 
 The application runs a number of background services that either listens on intents broadcasted by the Android OS or communicates the devices location to the server and retrieves sensor data from the server.
 
-### 1 SyncService
+### 1) SyncService
 
 Registers our SyncAdapter with the Android OS.
 
-### 2 RegistrationIntentService
+### 2) RegistrationIntentService
 
 Registers the GCM registration ID in the SharedPreferences. Triggers an event to perform a sync.
 
-### EMHTGcmListenerService
+### 3) EMHTGcmListenerService
 
 Listens for new GCM notifications. Triggers an event to perform a sync in case of a GCM notification containing a "message" with the content "sintef.android.emht.gcm.new_assignment".
 
-### EMHTInstanceIDListenerService
+### 4) EMHTInstanceIDListenerService
 
 Updates the GCM registration ID in case it is ever refreshed.
 
-### BootReceiver
+### 5) BootReceiver
 
 Starts the ServerSync on device boot.
 
-### AuthenticatorService
+### 6) AuthenticatorService
 
 Registers our AccountAuthenticator with the Android OS.
 
-### NetworkChangeReceiver
+### 7) NetworkChangeReceiver
 
 Listens for network events (i.e. WiFi switched on/off etc) and triggers an event to set the appropriate variable in ServerSync depending on whether we have network connectivity or not.
 
