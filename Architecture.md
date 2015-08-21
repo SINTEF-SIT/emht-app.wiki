@@ -12,11 +12,11 @@ The translation and communication of the models to and from the server is achiev
 
 The application runs a number of background services that either listens on intents broadcasted by the Android OS or communicates the devices location to the server and retrieves sensor data from the server.
 
-### SyncService
+### 1 SyncService
 
 Registers our SyncAdapter with the Android OS.
 
-### RegistrationIntentService
+### 2 RegistrationIntentService
 
 Registers the GCM registration ID in the SharedPreferences. Triggers an event to perform a sync.
 
