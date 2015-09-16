@@ -4,7 +4,7 @@ The account handling of the app is implemented using Androids AccountManager. Th
 
 ### Token management
 
-When the user successfully logs in the username and password as well as the URL of the server is stored on the account object. The AccountManager will try to retrieve the session token for the user from the server. If the server provides a 301 status code when the AccountManager submits its credentials, the password for the account is removed and the user is again presented with the login view. This should only be the case if the password for the user is changed or if the user is deleted.
+When the user successfully logs in the username and password as well as the URL of the server is stored on the account object. The AccountManager will try to retrieve the session token for the user from the server. If the server provides a 301 status code when the AccountManager submits its credentials, the password for the account is removed and the user is again presented with the login view. This should only be the case if the password for the user is changed or if the user is deleted on the backend.
 
 ## SyncAdapter
 
