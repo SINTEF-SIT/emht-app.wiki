@@ -55,6 +55,8 @@ This class diagram shows the major components of the application.
 
 ![Class diagram](https://raw.githubusercontent.com/SINTEF-SIT/emht-app/master/wiki_resources/class_diagram.png)
 
+[Click here for full size](https://raw.githubusercontent.com/SINTEF-SIT/emht-app/master/wiki_resources/class_diagram.png)
+
 ## External libraries
 
 The following libraries are utilised in this application:
