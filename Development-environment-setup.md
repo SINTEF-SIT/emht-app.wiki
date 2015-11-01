@@ -1,5 +1,3 @@
-# Development environment setup
-
 The project was developed using Android Studio.
 
 ## Android Manifest
